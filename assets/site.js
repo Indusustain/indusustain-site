@@ -6,7 +6,7 @@
     if (yearSpan) {
       yearSpan.textContent = new Date().getFullYear();
     }
-  
+
     // Mobile nav toggle
     if (toggle && nav) {
       toggle.addEventListener("click", () => {
